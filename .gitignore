@@ -1,0 +1,6 @@
+# This repository intentionally contains ONLY the README.
+# The installer (a self-contained zip with everything needed) is published
+# under Releases — no source, mod scripts, game data, or other code is tracked.
+/*
+!/.gitignore
+!/README.md
