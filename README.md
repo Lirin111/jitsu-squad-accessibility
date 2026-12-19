@@ -35,6 +35,8 @@ visually impaired players:
 
 - Run the installer again and choose **Uninstall / Restore Original**, **or**
 - Verify game files through Steam (Properties → Installed Files → Verify), **or**
+- If Steam updated the game after you installed the mod, do not restore `data.win.backup`:
+  it belongs to the old game version. Use Verify game files instead.
 - Manually: in the game folder delete `data.win`, rename `data.win.backup` to
   `data.win`, and delete `tolk_gm.dll`, `Tolk.dll`, `nvdaControllerClient64.dll`,
   and `SAAPI64.dll`.
